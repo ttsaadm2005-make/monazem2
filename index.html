@@ -34,6 +34,12 @@ nav i{position:absolute;top:5px;bottom:5px;width:calc((100% - 10px)/5);right:5px
 dialog{border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink);width:min(92vw,420px);margin:auto;padding:16px}
 label{display:block;margin-bottom:8px;font-size:13px}
 input,select,textarea{display:block;width:100%;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:7px 10px}
+/* Fix date input direction on iPhone */
+input[type="date"] {
+    direction: ltr !important;
+    text-align: left !important;
+    unicode-bidi: isolate;
+}
 </style>
 </head>
 <body>
